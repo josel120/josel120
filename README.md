@@ -5,6 +5,10 @@
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/jose-luis-gomez-araujo/"><img src="https://img.shields.io/badge/LinkedIn-Jose%20Luis%20G%C3%B3mez%20Araujo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
+
+<p align="center">
   <img src="https://skillicons.dev/icons?i=ts,react,angular,nextjs,nodejs,nestjs,flutter,rust,cpp,qt,python,unity&perline=12" alt="Stack" />
 </p>
 
@@ -59,4 +63,10 @@ En desarrollo, con temática limeña: *Combi Loca, Merge Papas, Cuy Jump, Motota
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=josel120&hide_border=true&theme=tokyonight" alt="Racha" />
+</p>
+
+---
+
+<p align="center">
+  ¿Hablamos? Escríbeme por <a href="https://www.linkedin.com/in/jose-luis-gomez-araujo/">LinkedIn</a>.
 </p>
