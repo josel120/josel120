@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jose-luis-gomez-araujo/"><img src="https://img.shields.io/badge/LinkedIn-Jose%20Luis%20G%C3%B3mez%20Araujo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://games.gaia-nexus.com"><img src="https://img.shields.io/badge/Juegos-games.gaia--nexus.com-7AA2F7?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Gaia Nexus Games" /></a>
+  <a href="https://games.gaia-nexus.com"><img src="https://img.shields.io/badge/Juegos-games.gaia--nexus.com-7AA2F7?style=for-the-badge" alt="Gaia Nexus Games" /></a>
 </p>
 
 <p align="center">
