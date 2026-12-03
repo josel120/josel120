@@ -1,6 +1,6 @@
 <h1 align="center">Hola, soy Jose Luis 👋</h1>
 <p align="center">
-  <b>Full Stack & AI Engineer</b> · Lima, Perú 🇵🇪<br>
+  <b>Full Stack & AI Engineer</b> · Venezolano 🇻🇪 en Lima, Perú 🇵🇪<br>
   Construyo juegos HTML5, apps con IA y herramientas para negocios locales.
 </p>
 
